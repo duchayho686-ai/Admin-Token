@@ -1,0 +1,12 @@
+{
+  "item.admintoken.admin_token": "Admin Token",
+  "item.admintoken.admin_token.tooltip.1": "Right-click to enter and execute any command.",
+  "item.admintoken.admin_token.tooltip.2": "Single-use • Works in Survival & Hardcore",
+  "gui.admintoken.title": "Admin Token",
+  "gui.admintoken.subtitle": "Enter a command (single-use, consumes 1 token)",
+  "gui.admintoken.command_label": "Command",
+  "gui.admintoken.execute": "Execute",
+  "gui.admintoken.cancel": "Cancel",
+  "message.admintoken.empty_command": "Command cannot be empty. Token was not consumed.",
+  "message.admintoken.no_token": "You must be holding an Admin Token to run a command."
+}

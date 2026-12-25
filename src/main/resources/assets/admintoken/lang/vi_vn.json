@@ -1,0 +1,12 @@
+{
+  "item.admintoken.admin_token": "Thẻ Lệnh (Admin Token)",
+  "item.admintoken.admin_token.tooltip.1": "Chuột phải để nhập và thực thi mọi lệnh Minecraft.",
+  "item.admintoken.admin_token.tooltip.2": "Dùng 1 lần • Hoạt động cả Sinh Tồn & Hardcore",
+  "gui.admintoken.title": "Thẻ Lệnh (Admin Token)",
+  "gui.admintoken.subtitle": "Nhập lệnh cần chạy (tiêu hao 1 thẻ sau khi thực thi)",
+  "gui.admintoken.command_label": "Lệnh",
+  "gui.admintoken.execute": "Thực thi",
+  "gui.admintoken.cancel": "Hủy",
+  "message.admintoken.empty_command": "Lệnh không được để trống. Thẻ chưa bị tiêu hao.",
+  "message.admintoken.no_token": "Bạn cần cầm Thẻ Lệnh (Admin Token) để thực thi lệnh."
+}
